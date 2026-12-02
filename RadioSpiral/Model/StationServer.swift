@@ -17,6 +17,12 @@ enum InstallEnvironment: Equatable {
         }
     }
 
+    /// What a Debug build reports. fastlane's screenshot runs pass `-FASTLANE_SNAPSHOT` (see
+    /// `setupSnapshot`); those count as the App Store, so screenshots show a listener's app.
+    static func forDebugBuild(arguments: [String]) -> InstallEnvironment {
+        arguments.contains("-FASTLANE_SNAPSHOT") ? .appStore : .xcode
+    }
+
     /// Nil until `resolve(_:)` finishes; treated as App Store until then. Main thread only.
     private(set) static var current: InstallEnvironment?
 
@@ -26,8 +32,9 @@ enum InstallEnvironment: Equatable {
         DispatchQueue.main.async {
             if let current { completion(current); return }
             #if DEBUG
-            current = .xcode
-            completion(.xcode)
+            let environment = forDebugBuild(arguments: ProcessInfo.processInfo.arguments)
+            current = environment
+            completion(environment)
             #else
             Task {
                 var verified: AppStore.Environment?

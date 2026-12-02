@@ -98,6 +98,7 @@
 		A1C0DE010000000000000129 /* DemoLiveShowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE010000000000000128 /* DemoLiveShowTests.swift */; };
 		A1C0DE01000000000000012B /* NowPlayingIdiomRefreshTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE01000000000000012A /* NowPlayingIdiomRefreshTests.swift */; };
 		A1C0DE010000000000000145 /* TraitChangeComparisonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE010000000000000144 /* TraitChangeComparisonTests.swift */; };
+		A1C0DE010000000000000147 /* SnapshotInstallEnvironmentTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE010000000000000146 /* SnapshotInstallEnvironmentTests.swift */; };
 		A1C0DE01000000000000012D /* AboutScreenHeaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE01000000000000012C /* AboutScreenHeaderTests.swift */; };
 		A1C0DE01000000000000012F /* NowPlayingSideInsetTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE01000000000000012E /* NowPlayingSideInsetTests.swift */; };
 		A1C0DE010000000000000131 /* NowPlayingViewDirectionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C0DE010000000000000130 /* NowPlayingViewDirectionTests.swift */; };
@@ -242,6 +243,7 @@
 		A1C0DE010000000000000128 /* DemoLiveShowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoLiveShowTests.swift; sourceTree = "<group>"; };
 		A1C0DE01000000000000012A /* NowPlayingIdiomRefreshTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingIdiomRefreshTests.swift; sourceTree = "<group>"; };
 		A1C0DE010000000000000144 /* TraitChangeComparisonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TraitChangeComparisonTests.swift; sourceTree = "<group>"; };
+		A1C0DE010000000000000146 /* SnapshotInstallEnvironmentTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotInstallEnvironmentTests.swift; sourceTree = "<group>"; };
 		A1C0DE01000000000000012C /* AboutScreenHeaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutScreenHeaderTests.swift; sourceTree = "<group>"; };
 		A1C0DE01000000000000012E /* NowPlayingSideInsetTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingSideInsetTests.swift; sourceTree = "<group>"; };
 		A1C0DE010000000000000130 /* NowPlayingViewDirectionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingViewDirectionTests.swift; sourceTree = "<group>"; };
@@ -380,6 +382,7 @@
 				A1C0DE010000000000000116 /* ViewControllerIdiomTests.swift */,
 				A1C0DE01000000000000012A /* NowPlayingIdiomRefreshTests.swift */,
 				A1C0DE010000000000000144 /* TraitChangeComparisonTests.swift */,
+				A1C0DE010000000000000146 /* SnapshotInstallEnvironmentTests.swift */,
 				A1C0DE01000000000000012C /* AboutScreenHeaderTests.swift */,
 				A1C0DE01000000000000012E /* NowPlayingSideInsetTests.swift */,
 				A1C0DE010000000000000130 /* NowPlayingViewDirectionTests.swift */,
@@ -782,6 +785,7 @@
 				A1C0DE010000000000000117 /* ViewControllerIdiomTests.swift in Sources */,
 				A1C0DE01000000000000012B /* NowPlayingIdiomRefreshTests.swift in Sources */,
 				A1C0DE010000000000000145 /* TraitChangeComparisonTests.swift in Sources */,
+				A1C0DE010000000000000147 /* SnapshotInstallEnvironmentTests.swift in Sources */,
 				A1C0DE01000000000000012D /* AboutScreenHeaderTests.swift in Sources */,
 				A1C0DE01000000000000012F /* NowPlayingSideInsetTests.swift in Sources */,
 				A1C0DE010000000000000131 /* NowPlayingViewDirectionTests.swift in Sources */,
