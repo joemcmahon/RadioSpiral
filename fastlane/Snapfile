@@ -1,10 +1,9 @@
 # Uncomment the lines below you want to change by removing the # in the beginning
 
-# A list of devices you want to take the screenshots from
-devices([
-  "iPhone 17 Pro Max",
-  "iPad Pro 13-inch (M5)"
- ])
+# A list of devices you want to take the screenshots from: Apple's required sizes,
+# iPhone 6.3" (1206x2622) and iPad 13" (2064x2752). fastlane checks that every device listed
+# here exists, so to shoot one simulator at a time, name it in SNAPSHOT_DEVICES (comma-separated).
+devices(ENV.fetch("SNAPSHOT_DEVICES", "iPhone 17 Pro,iPad Pro 13-inch (M5)").split(","))
 
  languages([
    "en-US",

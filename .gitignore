@@ -10,6 +10,7 @@ docs/plans/
 backlog
 .worktrees/
 screenshots/
+fastlane/screenshots-*/
 fastlane/edited-screenshots/
 build/
 
